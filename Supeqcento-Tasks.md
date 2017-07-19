@@ -4,7 +4,7 @@
 * sign up/sign in/sign out
 * dashboard
 * report
-#### 管仲阳
+#### 管仲洋
 * Trip replay
 * Help  
     - Get help/Contact us
