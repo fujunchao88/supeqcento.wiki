@@ -18,7 +18,7 @@
     - 设备状态/Summary
 * Trip replay
 * Settings
-    - Label/Geo-fence&POI
+    - /Notification/Geo-fence&POI/Label
 * Export
     - Asset/Installation data
 * Help  
