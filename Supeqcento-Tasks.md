@@ -7,6 +7,8 @@
     - Group/Asset/Device/Team/User/Notification
 #### 冯亮
 * Sign up/Sign in/Sign out
+* 告警功能
+    - 告警查询/消息盒子
 * Report
     - Alert/Mileage/Time/Fuel/Speed/Speed-Violation/Temperature/Maintenance/POI/Maintenance/Task
 * Settings
@@ -15,8 +17,6 @@
 * Dashboard
     - 设备状态/Summary
 * Trip replay
-* 告警功能
-    - 告警查询/消息盒子
 * Settings
     - Label/Geo-fence&POI
 * Export
