@@ -6,7 +6,6 @@
 * report
 #### 管仲阳
 * Trip replay
-* Device settings
 * Help  
     - Get help/Contact us
 * APP Download
