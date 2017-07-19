@@ -4,7 +4,7 @@
 * Sms service
 * Map view
 * Settings
-    - Group/Asset/Device/Team/User/Notification
+    - Group/Asset/Device/Team/User
 #### 冯亮
 * Sign up/Sign in/Sign out
 * 告警功能
