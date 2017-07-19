@@ -1,5 +1,5 @@
 #### 付俊超
-* __group manage__
+* group manage
 #### 冯亮
 * sign up/sign in/sign out
 * dashboard
