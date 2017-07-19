@@ -1,18 +1,18 @@
 #### 付俊超
-* settings
-    - Group setting
-    - Asset setting
-    - Device setting
-    - Team setting
-    - User setting
+* Settings
+    - Group/Asset/Device/Team/User/Notification
 #### 冯亮
-* sign up/sign in/sign out
-* report
-    - Mileage/Time/Fuel/Speed/Speed violation/Temperature/Maintenance
+* Sign up/Sign in/Sign out
+* Report
+    - Alert/Mileage/Time/Fuel/Speed/Speed violation/Temperature/Maintenance/POI/Maintenance/Task
+* Settings
+    - Maintenance/Task
 #### 管仲洋
 * Dashboard
     - 设备状态/Summary
 * Trip replay
+* Settings
+    - Label/Geo-fence&POI
 * Help  
     - Get help/Contact us
 * APP Download
