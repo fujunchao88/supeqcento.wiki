@@ -4,7 +4,7 @@
 #### 冯亮
 * Sign up/Sign in/Sign out
 * Report
-    - Alert/Mileage/Time/Fuel/Speed/Speed violation/Temperature/Maintenance/POI/Maintenance/Task
+    - Alert/Mileage/Time/Fuel/Speed/SpeedViolation/Temperature/Maintenance/POI/Maintenance/Task
 * Settings
     - Maintenance/Task
 #### 管仲洋
