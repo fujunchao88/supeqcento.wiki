@@ -1,4 +1,7 @@
 #### 付俊超
+* LBMP
+* Email
+* Map view
 * Settings
     - Group/Asset/Device/Team/User/Notification
 #### 冯亮
@@ -11,8 +14,12 @@
 * Dashboard
     - 设备状态/Summary
 * Trip replay
+* 告警功能
+    - 告警查询/消息盒子
 * Settings
     - Label/Geo-fence&POI
+* Export
+    - Asset/Installation data
 * Help  
     - Get help/Contact us
 * APP Download
