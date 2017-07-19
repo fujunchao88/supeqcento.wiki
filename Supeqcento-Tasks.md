@@ -1,7 +1,7 @@
 #### 付俊超
-* LBMP sender
-* Email sender
-* Sms sender
+* LBMP service
+* Email service
+* Sms service
 * Map view
 * Settings
     - Group/Asset/Device/Team/User/Notification
