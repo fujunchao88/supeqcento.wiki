@@ -3,10 +3,11 @@
 * Email service
 * Sms service
 * Map view
+* Sign up/Sign in/Sign out
 * Settings
     - Group/Asset/Device/Team/User
 #### 冯亮
-* Sign up/Sign in/Sign out
+* Organization
 * 告警功能
     - 告警查询/消息盒子
 * Report
