@@ -1,4 +1,5 @@
 初始化数据库脚本，在开发当中根据业务需求和处理逻辑对数据库结构修改和调整，并补充好字段comment。
+
 ```
 CREATE DATABASE `DB_SUPEQ_CENTO` DEFAULT CHARACTER SET utf8;
 
