@@ -425,3 +425,7 @@ CREATE TABLE `t_organization_setting` (
   UNIQUE KEY `Idx_t_organization_setting_org_id` (`org_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
+
+### Structure picture
+![struct](https://s3.amazonaws.com/location-Archive/supeq.png)
+
