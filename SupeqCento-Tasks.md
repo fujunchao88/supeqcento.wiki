@@ -14,6 +14,7 @@
     - Alert/Mileage/Time/Fuel/Speed/Speed-Violation/Temperature/Maintenance/POI/Maintenance/Task
 * Settings
     - Maintenance/Task
+* PUSH service
 #### 管仲洋
 * Dashboard
     - 设备状态/Summary
